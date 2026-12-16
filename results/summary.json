@@ -1,0 +1,20 @@
+[
+  {
+    "View": "Mild",
+    "Matches": 377,
+    "Inliers": 365,
+    "Error (px)": 0.05
+  },
+  {
+    "View": "Tilted",
+    "Matches": 292,
+    "Inliers": 278,
+    "Error (px)": 0.17
+  },
+  {
+    "View": "Steep",
+    "Matches": 181,
+    "Inliers": 174,
+    "Error (px)": 0.23
+  }
+]
